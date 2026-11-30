@@ -28,6 +28,8 @@
 
 <img width="657" height="101" alt="image" src="https://github.com/user-attachments/assets/5ca9e975-e7c2-44e6-b825-50b4f759435e" />
 
+### Parte 1 · Montar la CA con Easy-RSA y emitir los certificados
+
 
 
 
