@@ -20,3 +20,21 @@
 
 <img width="923" height="85" alt="image" src="https://github.com/user-attachments/assets/07ee7510-01f3-4393-9099-3428ea0fee9c" />
 
+#### 0.3 Ruta de retorno en srv-hmi
+
+<img width="592" height="165" alt="image" src="https://github.com/user-attachments/assets/e96ece9c-7489-4632-ab37-c096e360ed1b" />
+
+#### 0.4 Antes de montar nada: sin VPN no se llega
+
+<img width="657" height="101" alt="image" src="https://github.com/user-attachments/assets/5ca9e975-e7c2-44e6-b825-50b4f759435e" />
+
+
+
+
+
+
+
+
+
+
+
