@@ -15,3 +15,8 @@
 ##### srv-hmi con la red netlan:
 
 <img width="1003" height="82" alt="image" src="https://github.com/user-attachments/assets/2784bb2e-6cb7-4512-ba47-4997d9786666" />
+
+##### cliente:
+
+<img width="923" height="85" alt="image" src="https://github.com/user-attachments/assets/07ee7510-01f3-4393-9099-3428ea0fee9c" />
+
