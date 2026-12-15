@@ -34,12 +34,13 @@
 
 <img width="930" height="207" alt="image" src="https://github.com/user-attachments/assets/2dfdc5ab-3194-4707-8e3e-f2a473e65597" />
 
-##### Inicializa la PKI:
+##### Inicializa la PKI preparando la carpeta vacía en donde se guardará lo de la autoridad certificadora.
 
 
 <img width="762" height="290" alt="image" src="https://github.com/user-attachments/assets/fe37ba03-59ee-4d94-b168-7efec22063f3" />
 
 ##### 1.2 Crear la CA
+
 
 <img width="1076" height="286" alt="image" src="https://github.com/user-attachments/assets/5f31e85e-8185-4bdc-b496-6127de99164e" />
 
@@ -50,7 +51,6 @@ Confirmar:
 
 #### 1.3 Certificado de la pasarela (servidor)
 ##### Paso A
-
 <img width="1031" height="247" alt="image" src="https://github.com/user-attachments/assets/2f2a9ee5-8cc4-43dc-b25b-998bcc98262e" />
 
 <img width="1100" height="133" alt="image" src="https://github.com/user-attachments/assets/8ced9b57-02af-4c2a-9774-080f395c52c8" />
