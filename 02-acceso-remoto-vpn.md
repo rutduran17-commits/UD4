@@ -61,6 +61,9 @@ Confirmar:
 <img width="1032" height="125" alt="image" src="https://github.com/user-attachments/assets/6d6f6b94-32ef-4455-922a-f34b71facb15" />
 
 
+##### Paso B · Llevar la petición a srv-ca. Copia ~/easy-rsa/pki/reqs/vpn-gw.req a srv-ca (por ejemplo, a /tmp/) con scp o con una carpeta compartida de VirtualBox. Recuerda que solo se conecta el adaptador de gestión mientras copias.
+
+
 
 
 
