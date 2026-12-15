@@ -56,6 +56,7 @@ Confirmar:
 <img width="1100" height="133" alt="image" src="https://github.com/user-attachments/assets/8ced9b57-02af-4c2a-9774-080f395c52c8" />
 
 
+<img width="972" height="250" alt="image" src="https://github.com/user-attachments/assets/bc441a8d-ef86-4dd4-8d99-422a33dd338f" />
 
 
 
